@@ -1,0 +1,24 @@
+[project]
+name = "osf1-experiments"
+version = "0.1.0"
+description = "Traditional vessel segmentation and clinical analysis for the OMVIS study."
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "opencv-python",
+    "pandas",
+    "scikit-image",
+    "scipy",
+    "tqdm",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/osf1_experiments"]
+
+[tool.uv]
+package = true

@@ -1,0 +1,7 @@
+image_file,diagnosis_group,vessel_area_fraction,qc_status
+2019031800019_img_001.png,oral_leukoplakia_related,0.02516937,pass
+2019032100004_img_001.png,oral_leukoplakia_related,0.03856659,pass
+2019030600002_img_002.png,oral_leukoplakia_related,0.05775452,pass
+2019010300013_img_001.png,osmf_related,0.02178955,pass
+2019011400004_img_003.png,osmf_related,0.03684235,pass
+2019010900029_img_001.png,osmf_related,0.05154419,pass

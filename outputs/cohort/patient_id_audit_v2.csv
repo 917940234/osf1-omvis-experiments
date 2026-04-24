@@ -1,0 +1,11 @@
+patient_id,raw_patient_ids,raw_patient_id_count,diagnosis_groups,diagnosis_group_count,report_ids,report_count,image_count,has_raw_id_collision,has_mixed_diagnosis_group
+05516100,05516100,1,oral_leukoplakia_related | osmf_related,2,2019010700001 | 2019013100003 | 2019030600002,3,6,0,1
+05757566,05757566,1,osmf_related | other,2,2019013100019 | 2019041800004,2,4,0,1
+06596100,06596100,1,osmf_related | other,2,2019010900004 | 2019021800014 | 2019041800010,3,8,0,1
+06799439,06799439,1,oral_leukoplakia_related | osmf_related,2,2019012900022 | 2019040200002,2,3,0,1
+06808967,06808967,1,oral_leukoplakia_related | osmf_related,2,2019012100007 | 2019041500016,2,5,0,1
+06878013,06878013,1,oral_leukoplakia_related | other,2,2019030400011 | 2019040400008,2,6,0,1
+06891661,06891661,1,oral_leukoplakia_related | osmf_related,2,2019021800004 | 2019031800003 | 2019041900001,3,8,0,1
+06916537,06916537,1,oral_leukoplakia_related | osmf_related,2,2019012800015 | 2019032700007,2,4,0,1
+06956829,06956829,1,oral_leukoplakia_related | osmf_related,2,2019021400004 | 2019032100004,2,4,0,1
+06998042,06998042,1,oral_leukoplakia_related | osmf_related,2,2019022500015 | 2019032500011,2,5,0,1

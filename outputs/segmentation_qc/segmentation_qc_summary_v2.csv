@@ -1,0 +1,15 @@
+metric,value
+image_count,212
+review_image_count,4
+review_fraction,0.01886792
+empty_mask_count,0
+vessel_area_fraction_low,0.00000000
+vessel_area_fraction_high,0.09062433
+skeleton_length_density_low,0.00000000
+connected_component_count_high,357.50000000
+width_cv_high,0.46485144
+flag_low_area,0
+flag_high_area,1
+flag_low_skeleton_density,0
+flag_high_component_count,1
+flag_high_width_cv,2
